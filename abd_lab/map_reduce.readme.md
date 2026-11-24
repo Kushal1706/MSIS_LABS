@@ -286,7 +286,7 @@ and its required services are running.
 
 Execute the following command from the terminal:
 
-  hadoop jar jar_name.jar package_name.java_class_name /mrjobs/input/word.txt(it has to be created in the hdfs before only) /mrjobs/output/output_name
+      hadoop jar jar_name.jar package_name.java_class_name /mrjobs/input/word.txt(it has to be created in the hdfs before only) /mrjobs/output/output_name
 
 
 ### Command Explanation
